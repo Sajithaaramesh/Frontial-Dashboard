@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+
+<header class="header">
+    <h2 style="color: whitesmoke;"><center>Dynamic Dashboard For Project Reports</center></h2>
+
+    <div class="profile">
+        <img src="jp.jpg" id="profileImg">
+
+        <div class="dropdown" id="profileDropdown">
+            <p><b>Yashvi</b></p>
+            <small>Full Stack Developer</small>
+            <hr>
+            <a href="#" id="signOutBtn">Sign Out</a>
+        </div>
+    </div>
+</header>
+
+<nav class="navbar">
+    <a class="active">Dashboard</a>
+    <a>Reports</a>
+    <a>Settings</a>
+</nav>
+
+<main class="content">
+<div class="dashboard-container">
+
+<!-- ✅ Add Icon -->
+<button id="addBtn">➕ Add Project</button>
+
+<!-- ✅ Filter -->
+<label>Status Filter:</label>
+<select id="statusFilter">
+    <option value="All">All</option>
+    <option value="Pending">Pending</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Completed">Completed</option>
+</select>
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Project</th>
+<th>Status</th>
+<th onclick="sortByTask()" style="cursor:pointer">Task ▲▼</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="projectTable"></tbody>
+</table>
+
+<div class="pagination">
+<button id="prevBtn">Previous</button>
+<span id="pageInfo"></span>
+<button id="nextBtn">Next</button>
+</div>
+
+<div class="chart-container">
+<canvas id="taskBarChart"></canvas>
+</div>
+
+</div>
+</main>
+
+<!-- ✅ Add/Edit Modal -->
+<div id="projectModal" class="modal">
+<div class="modal-content">
+<h3> Adding Project</h3>
+<div id="project">
+    <input id="projectName" placeholder="Project Name" >
+</div>
+<input id="taskCount" type="number" placeholder="Task Count">
+
+<select id="statusInput">
+<option>Pending</option>
+<option>In Progress</option>
+<option>Completed</option>
+</select>
+
+<button id="saveProjectBtn">Save</button>
+<button onclick="closeModal()">Cancel</button>
+</div>
+</div>
+
+<!-- ✅ Delete Confirm -->
+<div id="deleteModal" class="modal">
+<div class="modal-content">
+<p>Do you want to delete?</p>
+<button id="confirmDelete">Yes</button>
+<button onclick="deleteModal.style.display='none'">No</button>
+</div>
+</div>
+
+<!-- ✅ Logout Modal -->
+<div id="logoutModal" class="modal">
+<div class="modal-content">
+<h3>Confirm Sign Out</h3>
+<p>Do you want to sign out?</p>
+<button id="confirmLogout">Yes</button>
+<button id="cancelLogout">No</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: url(nn.jpg) no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: black;
+}
+
+.contains {
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.contains h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color:black;
+}
+
+.contains label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 500;
+    color: black;
+}
+
+.contains input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.25);
+    color: black;
+    font-size: 14px;
+}
+
+.contains input::placeholder {
+    color: #e0e0e0;
+}
+
+.contains button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: rgba(69, 166, 71, 0.8);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    position: center;
+}
+
+.contains button:hover {
+    background: rgba(69, 166, 71, 1);
+    transform: scale(1.02);
+}
+
+.contains a {
+    text-decoration: none;
+    color: white;
+    display: block;
+}
+
+.contains p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #f81b1b;
+}
